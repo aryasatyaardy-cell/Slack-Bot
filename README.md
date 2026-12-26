@@ -1,5 +1,6 @@
 # Slack-Bot
 My first bot!
+
 <img width="459" height="100" alt="image" src="https://github.com/user-attachments/assets/f7c0a7d5-2189-456c-a128-e1617ee6c12f" />
 
 Try it on [my slack channel]([https://app.slack.com/client/E09V59WQY1E/C0D04DFEFAR](https://hackclub.enterprise.slack.com/archives/C0D04DFEFAR))
