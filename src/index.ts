@@ -16,13 +16,13 @@ const app = new App({
 
 
 // (async () => {
-    app.event("member_joined_channel", async ({ event, say }) => {
-        if (event.channel === process.env.CHANNEL_ID) {
-            await say(`<@${event.user}>  whalescome to my channel!`)
-        }
-    })
+app.event("member_joined_channel", async ({ event, say }) => {
+    if (event.channel === process.env.CHANNEL_ID) {
+        await say(`<@${event.user}>  whalescome to my channel!`)
+    }
+})
 
-    
+
 
 //     await app.start(process.env.PORT || 3000);
 
@@ -31,10 +31,10 @@ const app = new App({
 
 
 app.message(/^(Whale?|whale?).*/, async ({ context, say }) => {
-  // RegExp matches are inside of context.matches
-  const greeting = context.matches[0];
+    // RegExp matches are inside of context.matches
+    const greeting = context.matches[0];
 
-  await say(`{Insert whale noise}`);
+    await say(`{Insert whale noise}`);
 });
 
 // app.message(/^(Whale?).*/, async ({ context, say }) => {
@@ -45,18 +45,20 @@ app.message(/^(Whale?|whale?).*/, async ({ context, say }) => {
 
 
 app.command('/whalecome', async ({ command, ack, respond }) => {
-  // Acknowledge the command right away (must happen within 3 seconds)
-  await ack();
+    // Acknowledge the command right away (must happen within 3 seconds)
+    await ack();
 
-  await respond({
-    response_type: 'in_channel',
-    text: 'why r u summoning me for?',
-  });
+    await respond({
+        response_type: 'in_channel',
+        text: 'why r u summoning me for?',
+    });
 
     await new Promise((resolve) => setTimeout(resolve, 2000));
 
-  await respond({
-    response_type: 'in_channel',
-    text: 'im going back to bed',
-  });
+    await respond({
+        response_type: 'in_channel',
+        text: 'im going back to bed',
+    });
 });
+
+export default { fetch: receiver.fetch };
