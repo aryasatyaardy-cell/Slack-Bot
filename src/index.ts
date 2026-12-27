@@ -34,7 +34,7 @@ app.message(/^(Whale?|whale?).*/, async ({ context, say }) => {
     // RegExp matches are inside of context.matches
     const greeting = context.matches[0];
 
-    await say(`{Insert whale noise}`);
+    await say(`"Whales do not sing because they have an answer, they sing because they have a song." — Gregory Colbert`);
 });
 
 // app.message(/^(Whale?).*/, async ({ context, say }) => {
